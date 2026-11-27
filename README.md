@@ -26,10 +26,7 @@ Landing page statis (HTML/CSS/JS) untuk promosi affiliate Overlay PNG Quran Vert
 
 ### 1. Perbarui domain untuk preview WhatsApp/Facebook
 
-Di bagian `<head>` file `index.html`, ganti dua nilai berikut:
-
-- `https://YOUR-DOMAIN/assets/og-cover.webp` → URL publik gambar `assets/og-cover.webp` setelah deploy.
-- `https://YOUR-DOMAIN/` → URL publik landing page setelah deploy.
+Metadata preview saat ini sudah memakai domain yang tampak pada screenshot deploy: `https://quranoverlaypng.vercel.app/`. Bila menggunakan domain lain, perbarui `og:image`, `og:url`, dan canonical URL pada `<head>` file `index.html`.
 
 ### 2. Pasang Meta Pixel (opsional)
 
@@ -53,7 +50,7 @@ Harga yang ditampilkan di LP ini diambil dari halaman Lynk.id saat penyusunan:
 
 - Indonesia Edition — Rp59.000
 - Dual Language Edition — Rp79.000
-- Complete Bundle — Rp149.000
+- Complete Bundle — Rp149.000 (termasuk bonus Nama Surat PNG, nilai Rp39.000)
 
 Harga final, ketersediaan, detail isi, dan aturan lisensi mengikuti halaman checkout penjual. Ubah harga di tiga kartu paket jika penjual mengubahnya.
 
@@ -71,16 +68,16 @@ Copy halaman juga menjelaskan batas penggunaan: file PNG mentah tidak boleh diju
 - Semua animasi menghormati `prefers-reduced-motion`; tidak memakai library animasi eksternal.
 - Tidak memakai countdown, stok terbatas, testimoni, angka penjualan, atau klaim yang belum didukung materi produk.
 - Perbedaan paket dan harga ditampilkan sebelum pengunjung menuju checkout.
-- CTA utama menuju bagian pilihan paket; setiap tombol paket menuju link affiliate yang sesuai.
+- CTA utama menuju bagian pilihan paket; setiap tombol paket langsung menuju URL checkout Lynk.id yang sesuai.
 - Tidak ada form atau data pribadi yang dikumpulkan di landing page.
 
 Meta tetap melakukan review terhadap iklan dan destination page. Halaman yang berfungsi dengan baik tidak menjamin iklan pasti disetujui; pastikan copy dan materi iklan tetap sesuai kebijakan terbaru dan sama dengan penawaran di halaman ini.
 
 ## Sumber produk dan referensi
 
-- [Complete Bundle — Lynk.id](https://lynk.id/ghifarapoetra/le7mll2e4lo0)
-- [Indonesia Edition — Lynk.id](https://lynk.id/ghifarapoetra/j7qnj89vyv5d)
-- [Dual Language Edition — Lynk.id](https://lynk.id/ghifarapoetra/ng991wyjp1m3)
+- [Complete Bundle — Checkout Lynk.id](https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout)
+- [Indonesia Edition — Checkout Lynk.id](https://lynk.id/ghifarapoetra/j7qnj89vyv5d/checkout)
+- [Dual Language Edition — Checkout Lynk.id](https://lynk.id/ghifarapoetra/ng991wyjp1m3/checkout)
 - [Meta Blueprint — Understanding Meta Advertising Standards](https://storage.googleapis.com/understanding_meta_advertising_standards/Understanding_Meta_Advertising_Standards.pdf)
 - [Stripe — Ecommerce landing page best practices](https://stripe.com/en-ch/resources/more/ecommerce-landing-page-best-practices)
 - [Shopify — Landing page optimization strategies](https://www.shopify.com/blog/improving-landing-page-performance)
@@ -93,3 +90,13 @@ LP memuat dua carousel YouTube Shorts: empat contoh hasil konten dan dua video d
 Enam screenshot Instagram dari ZIP `pengguna.zip` sudah dikonversi ke WebP tanpa memotong isi screenshot. Tampilannya diberi label sebagai contoh akun/feed pengguna, bukan klaim angka penjualan, testimoni tertulis, endorsement, atau jaminan performa. Klik gambar untuk memperbesar.
 
 Catatan privasi: embed YouTube memuat konten dan layanan pihak ketiga dari YouTube saat bagian video dibuka/mendekati layar.
+
+
+## Update V5 — visual identity, workflow video, and direct checkout
+
+- Workflow card kini memuat YouTube Shorts `lzX77wE_lYQ` langsung dengan YouTube Privacy Enhanced Mode (`youtube-nocookie.com`). Video tidak autoplay; tautan alternatif ke YouTube tersedia di bawah player.
+- Palet visual diperbarui menjadi deep teal / emerald, mist green, dan copper accent agar berbeda dari halaman produk asal. Tombol utama memakai deep teal dengan teks putih; kontras pasangan ini sekitar 8,85:1.
+- Complete Bundle Rp149.000 kini menampilkan bonus Nama Surat PNG dengan nilai Rp39.000 sesuai informasi paket dari pemilik affiliate.
+- Tiga tombol paket mengarah langsung ke checkout: Indonesia Rp59.000, Dual Language Rp79.000, dan Complete Bundle Rp149.000. Harga/isi transaksi tetap mengikuti checkout Lynk.id.
+
+Referensi desain: CXL menjelaskan tidak ada warna tombol CTA yang universal paling tinggi konversinya; kontras dan hierarki visual lebih penting. WCAG 2.2 menetapkan minimum kontras 4,5:1 untuk teks normal. YouTube mendukung embed `youtube-nocookie.com` untuk Privacy Enhanced Mode.
