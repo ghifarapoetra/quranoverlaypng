@@ -123,6 +123,70 @@
     .video-info p{font-size:.8rem;color:#bbbcb4;margin:0;line-height:1.55}
     .video-note{margin-top:22px;color:#bdbeb6;font-size:.76rem;text-align:center}
 
+    /* Live YouTube examples + process carousel */
+    .real-results{background:linear-gradient(145deg,#20211e 0%,#2b2c27 100%);color:#fff}
+    .real-results .section-head p{color:#c6c5bd}
+    .real-results .eyebrow{color:#e5c27e}
+    .real-results .eyebrow:before{background:#e5c27e}
+    .real-results .section-head h2 span{color:#e9c477}
+    .demo{background:var(--cream);color:var(--ink)}
+    .demo .section-head p{color:var(--muted)}
+    .demo .eyebrow{color:var(--gold-dark)}
+    .demo .eyebrow:before{background:var(--gold)}
+    .demo .section-head h2 span{color:var(--gold-dark)}
+    .yt-carousel{max-width:970px;margin:0 auto;border-radius:28px;padding:clamp(16px,3vw,32px);overflow:hidden}
+    .yt-carousel.tone-dark{background:rgba(255,255,255,.055);border:1px solid rgba(255,255,255,.12);box-shadow:0 25px 60px rgba(0,0,0,.16)}
+    .yt-carousel.tone-light{background:#fff;border:1px solid var(--line);box-shadow:0 18px 48px rgba(45,38,22,.07)}
+    .yt-layout{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(24px,5vw,66px)}
+    .yt-player-shell{width:min(100%,292px);aspect-ratio:9/16;max-height:520px;justify-self:center;border-radius:22px;overflow:hidden;background:#080908;box-shadow:0 16px 44px rgba(0,0,0,.2)}
+    .yt-player{width:100%;height:100%;position:relative;display:grid;place-items:center;background:#080908}
+    .yt-player iframe{display:block;width:100%;height:100%;border:0;background:#080908;animation:ytPlayerIn .32s ease both}
+    .yt-placeholder{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:15px;width:100%;height:100%;padding:25px;text-align:center;color:#c9c8c0;font-size:.78rem;line-height:1.5;background:radial-gradient(circle at 50% 35%,#35362f,#10110f 68%)}
+    .yt-placeholder-play{width:58px;height:58px;display:grid;place-items:center;padding-left:4px;border-radius:50%;background:var(--gold);color:#fff;font-size:1.15rem;box-shadow:0 0 0 10px rgba(180,131,46,.13)}
+    .yt-meta{min-width:0;padding:10px 0}
+    .yt-count{display:inline-flex;align-items:center;padding:7px 12px;border-radius:999px;background:rgba(180,131,46,.14);color:#e6c47f;font-size:.72rem;font-weight:900;letter-spacing:.12em}
+    .tone-light .yt-count{background:#f5ecd9;color:var(--gold-dark)}
+    .yt-meta h3{font-size:clamp(1.55rem,3vw,2.35rem);line-height:1.08;letter-spacing:-.05em;margin:18px 0 12px;font-weight:900}
+    .yt-meta p{margin:0;color:#c7c7be;font-size:.94rem;line-height:1.75;max-width:440px}
+    .tone-light .yt-meta p{color:var(--muted)}
+    .yt-meta .yt-swipe-hint{margin-top:17px;font-size:.75rem;color:#aaa99f}
+    .tone-light .yt-meta .yt-swipe-hint{color:#85857c}
+    .yt-controls{display:flex;gap:10px;margin-top:23px}
+    .yt-nav-btn{width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(255,255,255,.2);border-radius:50%;background:rgba(255,255,255,.08);color:#fff;font-size:1.2rem;cursor:pointer;transition:transform .2s ease,background .2s ease,border-color .2s ease}
+    .yt-nav-btn:hover{transform:translateY(-2px);background:var(--gold);border-color:var(--gold)}
+    .tone-light .yt-nav-btn{border-color:var(--line);background:#fff;color:var(--ink)}
+    .tone-light .yt-nav-btn:hover{background:var(--gold);border-color:var(--gold);color:#fff}
+    .yt-dots{display:flex;flex-wrap:wrap;gap:8px;margin-top:17px}
+    .yt-dot{width:8px;height:8px;border:0;border-radius:999px;padding:0;background:rgba(255,255,255,.28);cursor:pointer;transition:width .25s ease,background .25s ease}
+    .yt-dot[aria-current="true"]{width:25px;background:#e5c27e}
+    .tone-light .yt-dot{background:#d8d3c9}
+    .tone-light .yt-dot[aria-current="true"]{background:var(--gold)}
+    .yt-watch-link{display:inline-flex;margin-top:22px;color:#e7c47d;font-size:.82rem;font-weight:850;text-decoration:none;border-bottom:1px solid rgba(231,196,125,.4);padding-bottom:3px}
+    .yt-watch-link:hover{border-color:currentColor}
+    .tone-light .yt-watch-link{color:var(--gold-dark)}
+    .yt-privacy-note{margin:18px auto 0;max-width:760px;text-align:center;color:#b7b7ad;font-size:.74rem}
+    .workflow-chips{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;margin:-10px auto 27px;max-width:920px}
+    .workflow-chips span{display:inline-flex;align-items:center;gap:8px;padding:9px 13px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:.78rem;font-weight:750;color:#484940}
+    .workflow-chips b{display:grid;place-items:center;width:22px;height:22px;border-radius:50%;background:#f4e8ce;color:#805a19;font-size:.65rem}
+    .process-summary{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:10px;margin:23px auto 0;color:var(--muted);font-size:.79rem}
+    .process-summary strong{color:var(--ink)}
+    .process-summary span{padding:7px 11px;background:#fff;border:1px solid var(--line);border-radius:9px}
+    .process-summary i{font-style:normal;color:var(--gold-dark);font-weight:900}
+    @keyframes ytPlayerIn{from{opacity:.4;transform:scale(.985)}to{opacity:1;transform:scale(1)}}
+
+    /* Instagram screenshots: real user-provided examples, not fabricated testimonials */
+    .social-proof{background:#fff}
+    .social-proof-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;max-width:1010px;margin:0 auto}
+    .social-proof-card{min-width:0;margin:0;padding:14px;background:#f8f6f1;border:1px solid var(--line);border-radius:20px;display:flex;flex-direction:column;align-items:center;text-align:center;transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease}
+    .social-proof-card:hover{transform:translateY(-4px);box-shadow:0 16px 32px rgba(32,33,30,.08);border-color:#ddcfb4}
+    .social-proof-card img{width:min(100%,220px);height:auto;aspect-ratio:573/1280;object-fit:contain;display:block;border-radius:11px;background:#fff;cursor:zoom-in;box-shadow:0 5px 18px rgba(25,25,22,.08)}
+    .social-proof-card figcaption{padding:12px 4px 3px}
+    .social-proof-card figcaption strong{display:block;font-size:.91rem;line-height:1.3}
+    .social-proof-card figcaption span{display:block;color:var(--muted);font-size:.73rem;line-height:1.45;margin-top:5px}
+    .social-proof-note{max-width:820px;margin:22px auto 0;text-align:center;color:#77786f;font-size:.75rem;line-height:1.65}
+    .social-proof-cta{display:flex;align-items:center;justify-content:center;gap:18px;flex-wrap:wrap;margin:25px auto 0}
+    .social-proof-cta p{margin:0;color:#4f5049;font-size:.9rem;font-weight:750}
+
     /* Examples */
     .examples{background:#fff}
     .gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;align-items:stretch}
@@ -301,6 +365,22 @@
       .feature-icon{width:37px;height:37px;margin-bottom:12px}
       .feature h3{font-size:.88rem}
       .feature p{font-size:.74rem}
+      .yt-layout{grid-template-columns:1fr;gap:20px}
+      .yt-player-shell{width:min(100%,248px);max-height:442px}
+      .yt-meta{text-align:center;padding:2px 4px 5px}
+      .yt-meta p{margin-inline:auto}
+      .yt-controls,.yt-dots{justify-content:center}
+      .yt-watch-link{justify-content:center}
+      .yt-carousel{border-radius:21px;padding:13px}
+      .workflow-chips{gap:7px;margin:0 auto 20px}
+      .workflow-chips span{font-size:.69rem;padding:7px 10px}
+      .process-summary{gap:7px;font-size:.7rem}
+      .process-summary span{padding:6px 8px}
+      .social-proof-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+      .social-proof-card{padding:8px;border-radius:14px}
+      .social-proof-card img{width:min(100%,190px)}
+      .social-proof-card figcaption strong{font-size:.78rem}
+      .social-proof-card figcaption span{font-size:.66rem}
       .demo-grid{grid-template-columns:1fr;gap:14px}
       .video-frame{aspect-ratio:4/3}
       .video-info{padding:15px 16px}
@@ -352,8 +432,8 @@
         <span class="brand-name">QURAN OVERLAY<small>ASET EDITING VIDEO</small></span>
       </a>
       <div class="nav-right">
-        <a class="nav-link" href="#contoh">Lihat contoh</a>
-        <a class="nav-link" href="#isi">Apa yang didapat?</a>
+        <a class="nav-link" href="#hasil">Hasil nyata</a>
+        <a class="nav-link" href="#pengguna">Cerita pengguna</a>
         <a class="btn btn-primary btn-small" href="#paket">Pilih edisi <span class="arrow">↗</span></a>
       </div>
     </div>
@@ -373,7 +453,7 @@
           </div>
           <div class="hero-actions">
             <a class="btn btn-primary" href="#paket">Lihat edisi & harga <span class="arrow">→</span></a>
-            <a class="btn btn-outline" href="#demo">Lihat contoh pemakaian</a>
+            <a class="btn btn-outline" href="#hasil">Lihat contoh pemakaian</a>
           </div>
           <p class="micro-trust">Bukan aplikasi editing atau kursus. Ini adalah aset PNG untuk dipakai di software editing yang mendukung format PNG.</p>
         </div>
@@ -450,34 +530,102 @@
       </div>
     </section>
 
+    <section class="section real-results" id="hasil">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Lihat contoh yang benar-benar tayang</span>
+          <h2>Bukan cuma mockup. <span>Lihat hasil kontennya.</span></h2>
+          <p>Putar langsung empat contoh video berikut. Geser untuk melihat variasi cara overlay ayat ditampilkan dalam konten pendek.</p>
+        </div>
+        <div class="yt-carousel tone-dark" data-youtube-carousel
+          data-videos='[{"id":"NQ-nzMUCPtY","title":"Contoh hasil penggunaan 01","description":"Contoh konten video dengan tampilan ayat Al-Qur’an sebagai elemen visual. Perhatikan bagaimana overlay menyatu dengan gaya konten kreatornya."},{"id":"IwGyPHGvgF4","title":"Contoh hasil penggunaan 02","description":"Contoh lain penggunaan overlay pada konten pendek. Setiap kreator bisa menyesuaikan footage, audio, dan komposisi sesuai identitas kanalnya."},{"id":"d4L3eUm96ag","title":"Contoh hasil penggunaan 03","description":"Lihat variasi penyajian ayat dan visual dalam video. File PNG dapat disusun sebagai lapisan di atas footage yang kamu pilih."},{"id":"5VvQ1ltn6d0","title":"Contoh hasil penggunaan 04","description":"Satu lagi referensi hasil konten untuk membantu membayangkan bagaimana aset ini dapat dipakai dalam workflow kreatif."}]'
+          aria-label="Carousel contoh hasil penggunaan Overlay Quran">
+          <div class="yt-layout">
+            <div class="yt-player-shell">
+              <div class="yt-player" data-yt-player aria-live="polite">
+                <div class="yt-placeholder"><span class="yt-placeholder-play">▶</span><span>Video akan dimuat saat bagian ini terlihat.</span></div>
+              </div>
+            </div>
+            <div class="yt-meta">
+              <span class="yt-count" data-yt-count>01 / 04</span>
+              <h3 data-yt-title>Contoh hasil penggunaan 01</h3>
+              <p data-yt-description>Contoh konten video dengan tampilan ayat Al-Qur’an sebagai elemen visual.</p>
+              <p class="yt-swipe-hint">Geser panel ini atau gunakan tombol untuk melihat contoh berikutnya.</p>
+              <div class="yt-controls">
+                <button class="yt-nav-btn" type="button" data-yt-prev aria-label="Video sebelumnya">←</button>
+                <button class="yt-nav-btn" type="button" data-yt-next aria-label="Video berikutnya">→</button>
+              </div>
+              <div class="yt-dots" data-yt-dots aria-label="Pilih video"></div>
+              <a class="yt-watch-link" data-yt-watch href="https://youtube.com/shorts/NQ-nzMUCPtY" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+        <p class="yt-privacy-note">Video berasal dari YouTube dan baru dimuat ketika bagian ini mendekati layar. Putar secara manual—tidak ada autoplay.</p>
+      </div>
+    </section>
+
     <section class="section demo" id="demo">
       <div class="container">
         <div class="section-head">
-          <span class="eyebrow">Lihat sebelum memilih</span>
-          <h2>Contoh tampilan dan <span>workflow editing.</span></h2>
-          <p>Putar cuplikan berikut untuk melihat gambaran materi promosi dan pemakaian overlay pada video.</p>
+          <span class="eyebrow">Lihat prosesnya</span>
+          <h2>Mulai dari HP pun bisa. <span>Ayatnya sudah disegmentasi.</span></h2>
+          <p>Jangan bayangkan harus mengetik atau memotong ayat dari nol. Demo ini memperlihatkan alur penggunaan aset, dari cara praktis sampai workflow editing yang lebih lengkap.</p>
         </div>
-        <div class="demo-grid">
-          <article class="video-card vertical">
-            <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/poster-vertical.jpg" aria-label="Video contoh promosi vertikal Quran Overlay">
-                <source src="assets/demo-vertical.mp4" type="video/mp4">
-                Browser kamu belum mendukung pemutaran video.
-              </video>
-            </div>
-            <div class="video-info"><h3>Contoh format vertikal</h3><p>Cuplikan materi promosi untuk melihat tampilan overlay dalam format video pendek.</p></div>
-          </article>
-          <article class="video-card">
-            <div class="video-frame">
-              <video controls playsinline preload="none" poster="assets/poster-editing.jpg" aria-label="Video contoh hasil dan proses editing Quran Overlay">
-                <source src="assets/demo-editing.mp4" type="video/mp4">
-                Browser kamu belum mendukung pemutaran video.
-              </video>
-            </div>
-            <div class="video-info"><h3>Contoh proses dan hasil</h3><p>Lihat bagaimana elemen ayat tampil di atas footage serta gambaran aset saat disusun dalam proses editing.</p></div>
-          </article>
+        <div class="workflow-chips" aria-label="Pilihan workflow">
+          <span><b>01</b> Bisa mulai dari HP</span>
+          <span><b>02</b> Bisa untuk Instagram Story</span>
+          <span><b>03</b> Bisa lanjut editing proper</span>
+          <span><b>04</b> Ayat panjang sudah disegmentasi</span>
         </div>
-        <p class="video-note">Video tidak diputar otomatis. Tekan tombol play untuk melihat contoh.</p>
+        <div class="yt-carousel tone-light" data-youtube-carousel
+          data-videos='[{"id":"K9PqGdL-B3M","title":"Demo proses penggunaan 01","description":"Lihat demonstrasi proses menyiapkan dan menggunakan overlay. Aset ayat sudah tersedia dalam format PNG sehingga kamu tinggal memilih bagian yang dibutuhkan."},{"id":"rFdM-5PwvJg","title":"Demo proses penggunaan 02","description":"Contoh workflow lain untuk memperlihatkan bahwa aset dapat dipakai dengan pendekatan yang lebih praktis maupun disusun dalam proses editing yang lebih lengkap."}]'
+          aria-label="Carousel demo proses penggunaan Overlay Quran">
+          <div class="yt-layout">
+            <div class="yt-player-shell">
+              <div class="yt-player" data-yt-player aria-live="polite">
+                <div class="yt-placeholder"><span class="yt-placeholder-play">▶</span><span>Video akan dimuat saat bagian ini terlihat.</span></div>
+              </div>
+            </div>
+            <div class="yt-meta">
+              <span class="yt-count" data-yt-count>01 / 02</span>
+              <h3 data-yt-title>Demo proses penggunaan 01</h3>
+              <p data-yt-description>Lihat demonstrasi proses menyiapkan dan menggunakan overlay.</p>
+              <p class="yt-swipe-hint">Geser panel ini atau gunakan tombol untuk melihat demo berikutnya.</p>
+              <div class="yt-controls">
+                <button class="yt-nav-btn" type="button" data-yt-prev aria-label="Demo sebelumnya">←</button>
+                <button class="yt-nav-btn" type="button" data-yt-next aria-label="Demo berikutnya">→</button>
+              </div>
+              <div class="yt-dots" data-yt-dots aria-label="Pilih demo"></div>
+              <a class="yt-watch-link" data-yt-watch href="https://youtube.com/shorts/K9PqGdL-B3M" target="_blank" rel="noopener noreferrer">Tonton di YouTube ↗</a>
+            </div>
+          </div>
+        </div>
+        <div class="process-summary">
+          <strong>Gambaran alurnya:</strong>
+          <span>Pilih surah/ayat yang dibutuhkan</span><i>→</i>
+          <span>Masukkan PNG ke aplikasi atau Story</span><i>→</i>
+          <span>Atur posisi dan durasi</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section social-proof" id="pengguna">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Contoh dari akun pengguna</span>
+          <h2>Lihat bagaimana kreator <span>memakainya di Instagram.</span></h2>
+          <p>Berikut tangkapan layar profil dan feed Instagram yang dibagikan sebagai bukti visual penggunaan Overlay Quran dalam konten ayat dan murottal.</p>
+        </div>
+        <div class="social-proof-grid">
+          <figure class="social-proof-card"><img src="assets/ig-user-01.webp" alt="Tangkapan layar profil dan feed Instagram Murotify Project" width="573" height="1280" loading="lazy"><figcaption><strong>Murotify Project</strong><span>Contoh profil dan feed konten murottal.</span></figcaption></figure>
+          <figure class="social-proof-card"><img src="assets/ig-user-02.webp" alt="Tangkapan layar profil dan feed Instagram Murovoice" width="573" height="1280" loading="lazy"><figcaption><strong>Murovoice</strong><span>Contoh feed video dengan tampilan ayat.</span></figcaption></figure>
+          <figure class="social-proof-card"><img src="assets/ig-user-03.webp" alt="Tangkapan layar profil dan feed Instagram Suhbatul Quran" width="573" height="1280" loading="lazy"><figcaption><strong>Suhbatul Qur’an</strong><span>Contoh akun dan konten bertema Al-Qur’an.</span></figcaption></figure>
+          <figure class="social-proof-card"><img src="assets/ig-user-04.webp" alt="Tangkapan layar profil dan feed Instagram joe.harton_" width="573" height="1280" loading="lazy"><figcaption><strong>joe.harton_</strong><span>Contoh feed dengan visual ayat di video.</span></figcaption></figure>
+          <figure class="social-proof-card"><img src="assets/ig-user-05.webp" alt="Tangkapan layar profil dan feed Instagram Muhammad Abyan Yacobi" width="573" height="1280" loading="lazy"><figcaption><strong>Muhammad Abyan Yacobi</strong><span>Contoh konten video murottal dan ayat.</span></figcaption></figure>
+          <figure class="social-proof-card"><img src="assets/ig-user-06.webp" alt="Tangkapan layar profil dan feed Instagram AYATIFIC Quran Media" width="573" height="1280" loading="lazy"><figcaption><strong>AYATIFIC | Quran Media</strong><span>Contoh feed media bertema Al-Qur’an.</span></figcaption></figure>
+        </div>
+        <p class="social-proof-note">Tangkapan layar ini dibagikan sebagai dokumentasi contoh penggunaan. Setiap akun memiliki gaya, audiens, dan hasil yang berbeda; tampilan ini bukan janji performa atau jaminan hasil yang sama.</p>
+        <div class="social-proof-cta"><p>Sudah kebayang konten seperti apa yang ingin kamu buat?</p><a class="btn btn-primary" href="#paket">Bandingkan edisi Overlay Quran <span class="arrow">→</span></a></div>
       </div>
     </section>
 
@@ -642,7 +790,7 @@
     const reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (!reduceMotion && 'IntersectionObserver' in window) {
       const revealTargets = document.querySelectorAll(
-        '.section-head,.problem-copy,.workflow-card,.feature,.video-card,.gallery figure,.price-card,.decision-bridge,.usage-item,.faq-list details,.closing .container'
+        '.section-head,.problem-copy,.workflow-card,.feature,.video-card,.yt-carousel,.social-proof-card,.gallery figure,.price-card,.decision-bridge,.usage-item,.faq-list details,.closing .container'
       );
       revealTargets.forEach(function(node, index){
         node.classList.add('reveal');
@@ -762,6 +910,90 @@
       }
     }, 30000);
 
+    // YouTube Shorts carousels: load only the active embed when its section nears the viewport.
+    document.querySelectorAll('[data-youtube-carousel]').forEach(function(carousel){
+      let videos = [];
+      try { videos = JSON.parse(carousel.dataset.videos || '[]'); } catch (error) { videos = []; }
+      if (!Array.isArray(videos) || !videos.length) return;
+      videos = videos.filter(function(video){ return video && /^[\w-]{6,20}$/.test(video.id || ''); });
+      if (!videos.length) return;
+
+      const player = carousel.querySelector('[data-yt-player]');
+      const title = carousel.querySelector('[data-yt-title]');
+      const description = carousel.querySelector('[data-yt-description]');
+      const count = carousel.querySelector('[data-yt-count]');
+      const watch = carousel.querySelector('[data-yt-watch]');
+      const dots = carousel.querySelector('[data-yt-dots]');
+      const previous = carousel.querySelector('[data-yt-prev]');
+      const next = carousel.querySelector('[data-yt-next]');
+      let active = 0;
+      let sectionNearViewport = false;
+      let startX = null;
+
+      function youtubeUrl(video){ return 'https://youtube.com/shorts/' + video.id; }
+      function updatePlayer(){
+        const video = videos[active];
+        title.textContent = video.title || 'Contoh video';
+        description.textContent = video.description || '';
+        count.textContent = String(active + 1).padStart(2, '0') + ' / ' + String(videos.length).padStart(2, '0');
+        watch.href = youtubeUrl(video);
+        if (!sectionNearViewport) return;
+        player.innerHTML = '';
+        const frame = document.createElement('iframe');
+        frame.title = video.title || 'Video YouTube Shorts';
+        frame.src = 'https://www.youtube-nocookie.com/embed/' + video.id + '?rel=0&modestbranding=1&playsinline=1';
+        frame.loading = 'lazy';
+        frame.referrerPolicy = 'strict-origin-when-cross-origin';
+        frame.allow = 'accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+        frame.allowFullscreen = true;
+        player.appendChild(frame);
+        dots.querySelectorAll('.yt-dot').forEach(function(dot, index){
+          dot.setAttribute('aria-current', index === active ? 'true' : 'false');
+        });
+      }
+      function goTo(index){
+        active = (index + videos.length) % videos.length;
+        updatePlayer();
+      }
+      videos.forEach(function(video, index){
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.className = 'yt-dot';
+        dot.setAttribute('aria-label', 'Lihat video ' + (index + 1));
+        dot.setAttribute('aria-current', index === 0 ? 'true' : 'false');
+        dot.addEventListener('click', function(){ goTo(index); });
+        dots.appendChild(dot);
+      });
+      previous.addEventListener('click', function(){ goTo(active - 1); });
+      next.addEventListener('click', function(){ goTo(active + 1); });
+      const swipeArea = carousel.querySelector('.yt-meta');
+      swipeArea.addEventListener('touchstart', function(event){
+        if (event.touches && event.touches.length === 1) startX = event.touches[0].clientX;
+      }, {passive:true});
+      swipeArea.addEventListener('touchend', function(event){
+        if (startX === null || !event.changedTouches || !event.changedTouches.length) return;
+        const delta = event.changedTouches[0].clientX - startX;
+        if (Math.abs(delta) > 48) goTo(active + (delta < 0 ? 1 : -1));
+        startX = null;
+      }, {passive:true});
+      if ('IntersectionObserver' in window) {
+        const videoObserver = new IntersectionObserver(function(entries){
+          entries.forEach(function(entry){
+            if (entry.isIntersecting && !sectionNearViewport) {
+              sectionNearViewport = true;
+              updatePlayer();
+              videoObserver.unobserve(carousel);
+            }
+          });
+        }, {rootMargin:'240px 0px', threshold:0.01});
+        videoObserver.observe(carousel);
+      } else {
+        sectionNearViewport = true;
+        updatePlayer();
+      }
+      updatePlayer();
+    });
+
     // Catat klik keluar ke halaman affiliate. Ini hanya mengukur klik, bukan pembelian.
     document.querySelectorAll('a[data-package]').forEach(function(link){
       link.addEventListener('click', function(){
@@ -778,7 +1010,7 @@
     const lightbox = document.getElementById('lightbox');
     const lightboxImage = document.getElementById('lightbox-image');
     const closeLightbox = function(){ lightbox.classList.remove('open'); lightboxImage.src=''; document.body.style.overflow=''; };
-    document.querySelectorAll('.gallery img').forEach(function(img){
+    document.querySelectorAll('.gallery img, .social-proof-grid img').forEach(function(img){
       img.addEventListener('click', function(){
         lightboxImage.src = img.src;
         lightboxImage.alt = img.alt;

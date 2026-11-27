@@ -4,8 +4,8 @@ Landing page statis (HTML/CSS/JS) untuk promosi affiliate Overlay PNG Quran Vert
 
 ## Isi folder
 
-- `index.html` — halaman utama, copywriting, layout responsif, FAQ, lightbox, scroll reveal, counter angka, progress bar, popup bantuan satu kali per sesi, dan event klik affiliate.
-- `assets/` — poster promosi yang dioptimalkan ke WebP, dua video promosi yang dikompresi, poster video, favicon, dan gambar Open Graph.
+- `index.html` — halaman utama, copywriting, layout responsif, FAQ, lightbox, scroll reveal, counter angka, progress bar, popup bantuan satu kali per sesi, carousel YouTube Shorts untuk hasil dan demo proses, galeri 6 screenshot Instagram, serta event klik affiliate.
+- `assets/` — poster promosi yang dioptimalkan ke WebP, enam screenshot Instagram pengguna yang dikompresi ke WebP, poster workflow, favicon, dan gambar Open Graph.
 - Semua tautan paket sudah dipasang ke tiga link affiliate Lynk.id yang diberikan.
 
 ## Deploy paling mudah (Netlify)
@@ -84,3 +84,12 @@ Meta tetap melakukan review terhadap iklan dan destination page. Halaman yang be
 - [Meta Blueprint — Understanding Meta Advertising Standards](https://storage.googleapis.com/understanding_meta_advertising_standards/Understanding_Meta_Advertising_Standards.pdf)
 - [Stripe — Ecommerce landing page best practices](https://stripe.com/en-ch/resources/more/ecommerce-landing-page-best-practices)
 - [Shopify — Landing page optimization strategies](https://www.shopify.com/blog/improving-landing-page-performance)
+
+
+## Bukti penggunaan dan video YouTube
+
+LP memuat dua carousel YouTube Shorts: empat contoh hasil konten dan dua video demo proses penggunaan. Hanya video aktif yang di-embed; iframe baru dimuat ketika bagian mendekati viewport. Tidak ada autoplay. Tombol panah, indikator titik, dan swipe pada panel teks dapat digunakan untuk berpindah video.
+
+Enam screenshot Instagram dari ZIP `pengguna.zip` sudah dikonversi ke WebP tanpa memotong isi screenshot. Tampilannya diberi label sebagai contoh akun/feed pengguna, bukan klaim angka penjualan, testimoni tertulis, endorsement, atau jaminan performa. Klik gambar untuk memperbesar.
+
+Catatan privasi: embed YouTube memuat konten dan layanan pihak ketiga dari YouTube saat bagian video dibuka/mendekati layar.
