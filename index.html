@@ -1019,6 +1019,23 @@
       updatePlayer();
     });
 
+    // Teruskan parameter fbclid dari iklan Meta ke semua tautan lynk.id agar atribusi konversi tetap terbaca.
+    (function forwardFbclidToLynk(){
+      const params = new URLSearchParams(window.location.search);
+      const fbclid = params.get('fbclid');
+      if (!fbclid) return;
+
+      document.querySelectorAll('a[href*="lynk.id"]').forEach(function(link){
+        try {
+          const targetUrl = new URL(link.href);
+          if (!targetUrl.searchParams.has('fbclid')) {
+            targetUrl.searchParams.set('fbclid', fbclid);
+            link.href = targetUrl.toString();
+          }
+        } catch (error) { /* abaikan jika format URL tidak valid */ }
+      });
+    })();
+
     // Catat klik keluar ke halaman affiliate. Ini hanya mengukur klik, bukan pembelian.
     document.querySelectorAll('a[data-package]').forEach(function(link){
       link.addEventListener('click', function(){
