@@ -262,6 +262,22 @@
     .footer-links a:hover{text-decoration:underline}
     .mobile-cta{display:none}
 
+    /* Offer & value stack (conversion) */
+    .hero-offer{display:flex;align-items:center;gap:14px;flex-wrap:wrap;margin:0 0 22px;padding:13px 16px;background:#fff;border:1px solid #C9DED5;border-left:4px solid var(--gold);border-radius:14px;max-width:560px}
+    .hero-offer b{font-size:.95rem;color:var(--ink)}
+    .hero-offer s{color:var(--muted);font-size:.86rem}
+    .hero-offer .offer-price{font-size:1.25rem;font-weight:950;letter-spacing:-.04em;color:var(--green)}
+    .hero-offer small{display:block;width:100%;color:var(--muted);font-size:.75rem;margin-top:-6px}
+    .used-by{margin-top:16px;color:#3F5D58;font-size:.8rem}
+    .used-by b{color:var(--ink)}
+    .value-stack{list-style:none;margin:16px 0 4px;padding:12px 14px;background:#F6FAF8;border:1px dashed #C9DED5;border-radius:12px;display:grid;gap:5px;font-size:.8rem;color:#3F5D58}
+    .value-stack li{display:flex;justify-content:space-between;gap:12px}
+    .value-stack .vs-total{border-top:1px solid #DCE8E2;padding-top:6px;margin-top:3px;font-weight:850;color:var(--ink)}
+    .value-stack .vs-total s{color:var(--muted);font-weight:700}
+    .price-card.featured .price{margin-top:10px;color:var(--green)}
+    .save-badge{display:inline-block;align-self:flex-start;background:#FFF3E6;color:var(--gold-dark);border:1px solid #F0D2B4;border-radius:999px;padding:4px 10px;font-size:.74rem;font-weight:900;margin-bottom:14px}
+    .yt-watch-link,.yt-privacy-note{display:none}
+
     /* Lightbox */
     .lightbox{position:fixed;inset:0;z-index:60;background:rgba(17,18,15,.88);display:none;align-items:center;justify-content:center;padding:25px}
     .lightbox.open{display:flex}
@@ -415,6 +431,8 @@
       .footer-links{margin-top:17px;white-space:normal}
       .mobile-cta{display:block;position:fixed;z-index:25;bottom:0;left:0;right:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:rgba(255,254,250,.96);backdrop-filter:blur(12px);border-top:1px solid var(--line)}
       .mobile-cta .btn{width:100%;min-height:48px}
+      .hero-offer{margin-inline:auto;text-align:left}
+      .used-by{text-align:center}
       body{padding-bottom:74px}
     }
     @media(max-width:380px){
@@ -451,7 +469,7 @@
       <div class="nav-right">
         <a class="nav-link" href="#hasil">Hasil nyata</a>
         <a class="nav-link" href="#pengguna">Cerita pengguna</a>
-        <a class="btn btn-primary btn-small" href="#paket">Pilih edisi <span class="arrow">↗</span></a>
+        <a class="btn btn-primary btn-small" href="#paket">Lihat paket</a>
       </div>
     </div>
   </header>
@@ -462,17 +480,24 @@
         <div class="hero-copy">
           <span class="eyebrow">Aset editing video • Full 30 juz</span>
           <h1>Editing murottal <span class="type-reveal">tanpa</span> repot copas ayat.</h1>
-          <p class="hero-lead">Ayat Al-Qur’an dan terjemahannya sudah disiapkan dalam file PNG transparan. Pilih file, pasang ke timeline, sesuaikan durasi, lalu lanjutkan editing.</p>
+          <p class="hero-lead">Ayat Al-Qur’an dan terjemahannya sudah jadi file PNG transparan. Tinggal tempel di Canva atau CapCut, atur durasi, selesai. Bisa langsung dari HP.</p>
           <div class="hero-points">
             <span class="pill"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Full 30 juz</span>
             <span class="pill"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>PNG transparan</span>
             <span class="pill"><svg viewBox="0 0 20 20" fill="none" aria-hidden="true"><path d="m4 10 4 4 8-9" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>3 opsi terjemahan</span>
           </div>
-          <div class="hero-actions">
-            <a class="btn btn-primary" href="#paket">Lihat edisi & harga <span class="arrow">→</span></a>
-            <a class="btn btn-outline" href="#hasil">Lihat contoh pemakaian</a>
+          <div class="hero-offer">
+            <b>Complete Bundle: 3 edisi + bonus</b>
+            <s>Rp226.000</s>
+            <span class="offer-price">Rp149.000</span>
+            <small>Harga kalau dibeli satuan: Indonesia Rp59rb + Dual Rp79rb + English Rp49rb + bonus Rp39rb.</small>
           </div>
-          <p class="micro-trust">Bukan aplikasi editing atau kursus. Ini adalah aset PNG untuk dipakai di software editing yang mendukung format PNG.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#paket">Lihat paket & harga</a>
+            <a class="btn btn-outline" href="#alur">Lihat cara pakainya</a>
+          </div>
+          <p class="used-by">Dipakai akun Qur’an seperti <b>@murotify.project</b>, <b>@suhbatul.quran</b>, dan <b>@ayatific</b>.</p>
+          <p class="micro-trust">Ini file PNG, bukan aplikasi atau kursus. Bisa dipakai di aplikasi edit video apa pun yang bisa impor PNG.</p>
         </div>
         <div class="hero-visual" aria-label="Pratinjau aset Quran Overlay">
           <div class="hero-product"><img src="assets/6.webp" alt="Mockup paket Overlay Quran untuk editing video murottal" width="1080" height="1080" fetchpriority="high"></div>
@@ -483,7 +508,7 @@
     <section class="stat-strip" aria-label="Ringkasan produk">
       <div class="container stats">
         <div class="stat"><strong data-counter="30" data-suffix=" Juz">30 Juz</strong><span>Dari Al-Fatihah sampai An-Naas</span></div>
-        <div class="stat"><strong data-counter="58000" data-format="id" data-suffix="+">58.000+</strong><span>File PNG yang tercantum di halaman produk</span></div>
+        <div class="stat"><strong data-counter="58000" data-format="id" data-suffix="+">58.000+</strong><span>File PNG siap pakai</span></div>
         <div class="stat"><strong data-counter="3" data-suffix=" versi">3 versi</strong><span>Indonesia, English, dan Dual Language</span></div>
       </div>
     </section>
@@ -520,12 +545,80 @@
       </div>
     </section>
 
+    <section class="section pricing" id="paket">
+      <div class="container">
+        <div class="section-head">
+          <span class="eyebrow">Harga</span>
+          <h2>Pilih paketnya. <span>Semua full 30 juz.</span></h2>
+          <p>Complete Bundle paling hemat: 3 edisi + bonus, rata-rata kurang dari Rp50rb per edisi.</p>
+        </div>
+        <div class="price-grid">
+          <article class="price-card">
+            <span class="price-tag">Hanya Bahasa Indonesia</span>
+            <h3>Indonesia Edition</h3>
+            <p class="price-desc">Untuk konten dengan ayat Al-Qur’an dan terjemahan Bahasa Indonesia.</p>
+            <div class="price">Rp59.000</div>
+            <div class="price-sub">1 edisi • Full 30 juz</div>
+            <ul class="includes">
+              <li><span class="check">✓</span><span>Ayat Al-Qur’an + terjemah Indonesia (Kemenag RI)</span></li>
+              <li><span class="check">✓</span><span>File PNG siap pakai dengan background transparan</span></li>
+              <li><span class="check">✓</span><span>Segmentasi ayat untuk kebutuhan editing</span></li>
+            </ul>
+            <a class="btn btn-outline" href="https://lynk.id/ghifarapoetra/j7qnj89vyv5d/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="indonesia" data-price="59000">Lanjut ke checkout <span class="arrow">↗</span></a>
+          </article>
+          <article class="price-card">
+            <span class="price-tag">Untuk konten bilingual</span>
+            <h3>Dual Language Edition</h3>
+            <p class="price-desc">Untuk satu tampilan yang memuat terjemahan Indonesia dan English.</p>
+            <div class="price">Rp79.000</div>
+            <div class="price-sub">1 edisi • Full 30 juz</div>
+            <ul class="includes">
+              <li><span class="check">✓</span><span>Ayat Al-Qur’an + terjemah Indonesia & English</span></li>
+              <li><span class="check">✓</span><span>Terjemah English: Shaheeh International</span></li>
+              <li><span class="check">✓</span><span>PNG transparan dan segmentasi ayat</span></li>
+            </ul>
+            <a class="btn btn-outline" href="https://lynk.id/ghifarapoetra/ng991wyjp1m3/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="dual-language" data-price="79000">Lanjut ke checkout <span class="arrow">↗</span></a>
+          </article>
+          <article class="price-card featured">
+            <span class="recommend">PALING HEMAT</span>
+            <span class="price-tag">Semua versi sekaligus</span>
+            <h3>Complete Bundle</h3>
+            <p class="price-desc">Untuk kreator yang ingin fleksibel memakai semua versi bahasa, sekaligus mendapat bonus aset Nama Surat PNG.</p>
+            <ul class="value-stack" aria-label="Rincian harga satuan">
+              <li><span>Indonesia Edition</span><span>Rp59.000</span></li>
+              <li><span>Dual Language Edition</span><span>Rp79.000</span></li>
+              <li><span>English Edition</span><span>Rp49.000</span></li>
+              <li><span>Bonus Nama Surat PNG</span><span>Rp39.000</span></li>
+              <li class="vs-total"><span>Kalau beli satuan</span><s>Rp226.000</s></li>
+            </ul>
+            <div class="price">Rp149.000</div>
+            <div class="price-sub">3 edisi • Full 30 juz + bonus</div>
+            <span class="save-badge">Hemat Rp77.000 • kurang dari Rp5.000 per juz</span>
+            <ul class="includes">
+              <li><span class="check">✓</span><span>Indonesia Edition</span></li>
+              <li><span class="check">✓</span><span>English Edition</span></li>
+              <li><span class="check">✓</span><span>Dual Language Edition</span></li>
+              <li><span class="check">✓</span><span>Ketiganya mencakup full 30 juz</span></li>
+              <li class="bundle-bonus"><span class="bonus-star">✦</span><span><strong>Bonus Nama Surat PNG</strong><small>Nilai produk Rp39.000 — sudah termasuk dalam Complete Bundle.</small></span></li>
+            </ul>
+            <a class="btn btn-primary" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle" data-price="149000">Ambil Complete Bundle</a>
+          </article>
+        </div>
+        <div class="decision-bridge">
+          <div><strong>Masih bingung pilih yang mana?</strong><p>Kontenmu cuma Bahasa Indonesia? Indonesia Edition sudah cukup. Tapi dengan tambahan Rp90rb, Complete Bundle memberi 2 edisi lagi (English &amp; Dual) plus bonus, jadi kontenmu bisa menjangkau penonton luar negeri juga.</p>
+            <a class="btn btn-outline btn-small wa-consult" href="https://wa.me/6285175132050?text=Halo%20Admin%2C%20saya%20mau%20tanya%20tentang%20Overlay%20PNG%20Quran%20untuk%20editing%20video." target="_blank" rel="noopener noreferrer" data-whatsapp-consult> Tanya Admin via WhatsApp <span class="arrow">↗</span></a>
+          </div>
+          <a class="btn btn-dark btn-small" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle-bridge" data-price="149000">Ambil Complete Bundle</a>
+        </div>
+      </div>
+    </section>
+
     <section class="section inside" id="isi">
       <div class="container">
         <div class="section-head">
           <span class="eyebrow">Yang disiapkan di dalamnya</span>
           <h2>Bukan sekadar kumpulan teks. <span>Sudah disusun untuk editing.</span></h2>
-          <p>Ringkasan fitur berdasarkan halaman penawaran produk. Detail edisi yang dipilih akan mengikuti paket pada halaman checkout.</p>
+          <p>Semua sudah dirapikan. Kamu tinggal pilih ayat dan pakai.</p>
         </div>
         <div class="feature-grid">
           <article class="feature">
@@ -546,7 +639,7 @@
           </article>
           <article class="feature">
             <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19V5m0 14h16"/><path d="M8 15V9m4 10V5m4 10V8m4 11V6"/></svg></div>
-            <h3>Tampilan bergaya mushaf</h3><p>Halaman produk menyebut font dirancang menyerupai Mushaf Madinah 1441H.</p>
+            <h3>Tampilan bergaya mushaf</h3><p>Font dibuat mirip Mushaf Madinah 1441H, rapi dan mudah dibaca.</p>
           </article>
           <article class="feature">
             <div class="feature-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2.5" y="4" width="19" height="16" rx="2"/><path d="M8 20V4m8 16V4M2.5 9h19M2.5 15h19"/></svg></div>
@@ -561,7 +654,7 @@
         <div class="section-head">
           <span class="eyebrow">Lihat contoh yang benar-benar tayang</span>
           <h2>Bukan cuma mockup. <span>Lihat hasil kontennya.</span></h2>
-          <p>Putar langsung empat contoh video berikut. Geser untuk melihat variasi cara overlay ayat ditampilkan dalam konten pendek.</p>
+          <p>Empat video yang sudah tayang. Geser untuk lihat yang lain.</p>
         </div>
         <div class="yt-carousel tone-dark" data-youtube-carousel
           data-videos='[{"id":"NQ-nzMUCPtY","title":"Contoh hasil penggunaan 01","description":"Contoh konten video dengan tampilan ayat Al-Qur’an sebagai elemen visual. Perhatikan bagaimana overlay menyatu dengan gaya konten kreatornya."},{"id":"IwGyPHGvgF4","title":"Contoh hasil penggunaan 02","description":"Contoh lain penggunaan overlay pada konten pendek. Setiap kreator bisa menyesuaikan footage, audio, dan komposisi sesuai identitas kanalnya."},{"id":"d4L3eUm96ag","title":"Contoh hasil penggunaan 03","description":"Lihat variasi penyajian ayat dan visual dalam video. File PNG dapat disusun sebagai lapisan di atas footage yang kamu pilih."},{"id":"5VvQ1ltn6d0","title":"Contoh hasil penggunaan 04","description":"Satu lagi referensi hasil konten untuk membantu membayangkan bagaimana aset ini dapat dipakai dalam workflow kreatif."}]'
@@ -650,8 +743,8 @@
           <figure class="social-proof-card"><img src="assets/ig-user-05.webp" alt="Tangkapan layar profil dan feed Instagram Muhammad Abyan Yacobi" width="573" height="1280" loading="lazy"><figcaption><strong>Muhammad Abyan Yacobi</strong><span>Contoh konten video murottal dan ayat.</span></figcaption></figure>
           <figure class="social-proof-card"><img src="assets/ig-user-06.webp" alt="Tangkapan layar profil dan feed Instagram AYATIFIC Quran Media" width="573" height="1280" loading="lazy"><figcaption><strong>AYATIFIC | Quran Media</strong><span>Contoh feed media bertema Al-Qur’an.</span></figcaption></figure>
         </div>
-        <p class="social-proof-note">Tangkapan layar ini dibagikan sebagai dokumentasi contoh penggunaan. Setiap akun memiliki gaya, audiens, dan hasil yang berbeda; tampilan ini bukan janji performa atau jaminan hasil yang sama.</p>
-        <div class="social-proof-cta"><p>Sudah kebayang konten seperti apa yang ingin kamu buat?</p><a class="btn btn-primary" href="#paket">Bandingkan edisi Overlay Quran <span class="arrow">→</span></a></div>
+        <p class="social-proof-note">Tiap akun punya gaya dan hasil sendiri. Ini contoh pemakaian, bukan jaminan jumlah views.</p>
+        <div class="social-proof-cta"><p>Sudah kebayang kontennya?</p><a class="btn btn-primary" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle-proof" data-price="149000">Ambil Complete Bundle, Rp149rb</a></div>
       </div>
     </section>
 
@@ -668,68 +761,6 @@
           <figure><img src="assets/9.webp" alt="Tiga pilihan tampilan terjemahan Indonesia, English, dan Dual Language" width="1080" height="1080" loading="lazy"><figcaption>Pilihan bahasa<span>Indonesia, English, atau gabungan keduanya.</span></figcaption></figure>
           <figure><img src="assets/7.webp" alt="Mockup contoh overlay Quran dalam timeline editing" width="1080" height="1080" loading="lazy"><figcaption>Contoh di timeline<span>File PNG diposisikan di atas footage video.</span></figcaption></figure>
           <figure><img src="assets/6.webp" alt="Mockup kemasan Overlay PNG Quran Vertical Full 30 Juz" width="1080" height="1080" loading="lazy"><figcaption>Gambaran produk<span>Aset editing video untuk konten vertikal.</span></figcaption></figure>
-        </div>
-      </div>
-    </section>
-
-    <section class="section pricing" id="paket">
-      <div class="container">
-        <div class="section-head">
-          <span class="eyebrow">Pilih sesuai kebutuhan</span>
-          <h2>Satu edisi atau <span>paket lengkap?</span></h2>
-          <p>Semua pilihan dirancang untuk kebutuhan konten yang berbeda. Tidak perlu mengambil paket paling besar bila satu bahasa sudah cukup.</p>
-        </div>
-        <p class="pricing-intro">Pilih edisi sesuai bahasa kontenmu. Complete Bundle mencakup tiga versi overlay sekaligus, ditambah bonus Nama Surat PNG.</p>
-        <div class="price-grid">
-          <article class="price-card">
-            <span class="price-tag">Pilihan hemat</span>
-            <h3>Indonesia Edition</h3>
-            <p class="price-desc">Untuk konten dengan ayat Al-Qur’an dan terjemahan Bahasa Indonesia.</p>
-            <div class="price">Rp59.000</div>
-            <div class="price-sub">1 edisi • Full 30 juz</div>
-            <ul class="includes">
-              <li><span class="check">✓</span><span>Ayat Al-Qur’an + terjemah Indonesia (Kemenag RI)</span></li>
-              <li><span class="check">✓</span><span>File PNG siap pakai dengan background transparan</span></li>
-              <li><span class="check">✓</span><span>Segmentasi ayat untuk kebutuhan editing</span></li>
-            </ul>
-            <a class="btn btn-outline" href="https://lynk.id/ghifarapoetra/j7qnj89vyv5d/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="indonesia" data-price="59000">Lanjut ke checkout <span class="arrow">↗</span></a>
-          </article>
-          <article class="price-card">
-            <span class="price-tag">Untuk konten bilingual</span>
-            <h3>Dual Language Edition</h3>
-            <p class="price-desc">Untuk satu tampilan yang memuat terjemahan Indonesia dan English.</p>
-            <div class="price">Rp79.000</div>
-            <div class="price-sub">1 edisi • Full 30 juz</div>
-            <ul class="includes">
-              <li><span class="check">✓</span><span>Ayat Al-Qur’an + terjemah Indonesia & English</span></li>
-              <li><span class="check">✓</span><span>Terjemah English: Shaheeh International</span></li>
-              <li><span class="check">✓</span><span>PNG transparan dan segmentasi ayat</span></li>
-            </ul>
-            <a class="btn btn-outline" href="https://lynk.id/ghifarapoetra/ng991wyjp1m3/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="dual-language" data-price="79000">Lanjut ke checkout <span class="arrow">↗</span></a>
-          </article>
-          <article class="price-card featured">
-            <span class="recommend">REKOMENDASI PALING LENGKAP</span>
-            <span class="price-tag">Semua versi sekaligus</span>
-            <h3>Complete Bundle</h3>
-            <p class="price-desc">Untuk kreator yang ingin fleksibel memakai semua versi bahasa, sekaligus mendapat bonus aset Nama Surat PNG.</p>
-            <div class="price">Rp149.000</div>
-            <div class="price-sub">3 edisi • Full 30 juz + bonus tambahan</div>
-            <p class="price-desc">Jika membutuhkan ketiga versi, satu paket ini lebih hemat dibanding mengambilnya secara terpisah.</p>
-            <ul class="includes">
-              <li><span class="check">✓</span><span>Indonesia Edition</span></li>
-              <li><span class="check">✓</span><span>English Edition</span></li>
-              <li><span class="check">✓</span><span>Dual Language Edition</span></li>
-              <li><span class="check">✓</span><span>Ketiganya mencakup full 30 juz</span></li>
-              <li class="bundle-bonus"><span class="bonus-star">✦</span><span><strong>Bonus Nama Surat PNG</strong><small>Nilai produk Rp39.000 — sudah termasuk dalam Complete Bundle.</small></span></li>
-            </ul>
-            <a class="btn btn-primary" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle" data-price="149000">Checkout Complete Bundle <span class="arrow">↗</span></a>
-          </article>
-        </div>
-        <div class="decision-bridge">
-          <div><strong>Masih bingung pilih yang mana?</strong><p>Jika hanya membuat konten berbahasa Indonesia, edisi Indonesia sudah cukup. Bila ingin mengembangkan konten ke beberapa audiens atau format bahasa, Complete Bundle menyediakan ketiga versi sekaligus.</p>
-            <a class="btn btn-outline btn-small wa-consult" href="https://wa.me/6285175132050?text=Halo%20Admin%2C%20saya%20mau%20tanya%20tentang%20Overlay%20PNG%20Quran%20untuk%20editing%20video." target="_blank" rel="noopener noreferrer" data-whatsapp-consult> Tanya Admin via WhatsApp <span class="arrow">↗</span></a>
-          </div>
-          <a class="btn btn-dark btn-small" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle-bridge" data-price="149000">Checkout paket lengkap <span class="arrow">↗</span></a>
         </div>
       </div>
     </section>
@@ -760,14 +791,14 @@
         </div>
         <div class="faq-list">
           <details><summary>Ini aplikasi editing atau file apa?</summary><p>Ini adalah aset berupa file PNG overlay ayat Al-Qur’an dan terjemahan, bukan aplikasi editing dan bukan kursus. File digunakan di software editing video yang mendukung format PNG.</p></details>
-          <details><summary>Apakah isinya lengkap 30 juz?</summary><p>Ya. Halaman produk menyebut cakupan dari Al-Fatihah sampai An-Naas. Pilihan edisi tunggal maupun Complete Bundle mengikuti deskripsi paket di halaman Lynk.id.</p></details>
+          <details><summary>Apakah isinya lengkap 30 juz?</summary><p>Ya, dari Al-Fatihah sampai An-Naas, di semua edisi.</p></details>
           <details><summary>Apa perbedaan tiga pilihannya?</summary><p>Indonesia Edition berisi terjemah Indonesia. Dual Language Edition berisi terjemah Indonesia dan English dalam satu tampilan. Complete Bundle berisi Indonesia Edition, English Edition, dan Dual Language Edition sekaligus, ditambah bonus Nama Surat PNG (nilai Rp39.000).</p></details>
           <details><summary>Apa bonus tambahan di Complete Bundle?</summary><p>Complete Bundle juga mencakup bonus Nama Surat PNG dengan nilai produk Rp39.000, di luar tiga edisi overlay: Indonesia, English, dan Dual Language.</p></details>
-          <details><summary>Apakah PNG-nya punya background transparan?</summary><p>Ya, halaman produk mencantumkan file PNG dengan background transparan agar bisa ditempatkan di atas footage video.</p></details>
-          <details><summary>Bisa digunakan di CapCut atau aplikasi editing lain?</summary><p>Gunakan pada aplikasi editing yang mendukung impor PNG. Kompatibilitas dan kemudahan workflow tetap bergantung pada aplikasi serta perangkat yang digunakan.</p></details>
+          <details><summary>Apakah PNG-nya punya background transparan?</summary><p>Ya. Tinggal taruh di atas video, tanpa perlu hapus background.</p></details>
+          <details><summary>Bisa digunakan di CapCut atau aplikasi editing lain?</summary><p>Bisa. Semua aplikasi yang bisa impor gambar PNG, misalnya CapCut dan Canva, di HP maupun laptop.</p></details>
           <details><summary>Boleh membagikan atau menjual kembali file PNG?</summary><p>Tidak. Ketentuan produk melarang penjualan ulang maupun distribusi ulang file sumber. Yang digunakan adalah aset untuk membuat karya video, bukan untuk dibagikan sebagai file mentah.</p></details>
           <details><summary>Boleh digunakan untuk video milik klien?</summary><p>Ketentuan penggunaan dapat berbeda antar-edisi. Periksa lisensi pada halaman checkout dari edisi yang dipilih. Jangan menganggap izin dari satu edisi otomatis berlaku untuk edisi lainnya.</p></details>
-          <details><summary>Bagaimana cara mendapatkan produknya?</summary><p>Pilih edisi, lanjutkan ke halaman Lynk.id, lalu ikuti instruksi pembayaran dan pengiriman digital yang tersedia di sana. Detail transaksi dan akses file dikelola oleh halaman penjual.</p></details>
+          <details><summary>Bagaimana cara mendapatkan produknya?</summary><p>Klik tombol paket, bayar di Lynk.id, lalu ikuti petunjuk akses file yang muncul setelah pembayaran.</p></details>
         </div>
       </div>
     </section>
@@ -776,8 +807,9 @@
       <div class="container">
         <span class="eyebrow">Siap merapikan workflow?</span>
         <h2>Ayatnya sudah disiapkan. <span>Saatnya fokus berkarya.</span></h2>
-        <p>Lihat contoh, tentukan format bahasa yang dibutuhkan, lalu pilih edisi yang paling sesuai.</p>
-        <a class="btn btn-primary" href="#paket">Pilih edisi Overlay Quran <span class="arrow">→</span></a>
+        <p>Complete Bundle: 3 edisi full 30 juz + bonus Nama Surat PNG, Rp149.000.</p>
+        <a class="btn btn-primary" href="https://lynk.id/ghifarapoetra/le7mll2e4lo0/checkout" target="_blank" rel="noopener noreferrer sponsored" data-package="complete-bundle-closing" data-price="149000">Ambil Complete Bundle</a>
+        <p style="margin-top:14px"><a href="#paket" style="color:inherit">Atau lihat edisi satuan mulai Rp59rb</a></p>
       </div>
     </section>
   </main>
@@ -793,17 +825,17 @@
     </div>
   </footer>
 
-  <div class="mobile-cta"><a class="btn btn-primary" href="#paket">Lihat pilihan paket <span class="arrow">↑</span></a></div>
+  <div class="mobile-cta"><a class="btn btn-primary" href="#paket">Lihat paket • mulai Rp59rb</a></div>
 
   <div class="assist-overlay" id="assist-popup" hidden>
     <section class="assist-popup-card" role="dialog" aria-modal="true" aria-labelledby="assist-title" aria-describedby="assist-copy">
       <button class="assist-close" type="button" id="assist-close" aria-label="Tutup popup">×</button>
-      <span class="assist-kicker"><span class="assist-dot"></span> Masih ingin melihat lebih dulu?</span>
-      <h2 id="assist-title">Lihat cara pakainya sebelum memilih.</h2>
-      <p id="assist-copy">Cek contoh video dan alur editing-nya. Setelah itu, kamu bisa membandingkan edisi yang paling sesuai dengan kebutuhan kontenmu.</p>
+      <span class="assist-kicker"><span class="assist-dot"></span> Masih menimbang?</span>
+      <h2 id="assist-title">3 edisi + bonus, Rp149rb.</h2>
+      <p id="assist-copy">Complete Bundle berisi edisi Indonesia, English, dan Dual Language (full 30 juz) plus bonus Nama Surat PNG. Kalau dibeli satuan totalnya Rp226rb.</p>
       <div class="assist-actions">
-        <a class="btn btn-primary" href="#demo" data-popup-close>Lihat contoh pemakaian <span class="arrow">→</span></a>
-        <a class="assist-secondary" href="#paket" data-popup-close>Langsung bandingkan paket</a>
+        <a class="btn btn-primary" href="#paket" data-popup-close>Lihat paket</a>
+        <a class="assist-secondary" href="#alur" data-popup-close>Lihat cara pakainya dulu</a>
       </div>
       <p class="assist-footnote">Tidak ada diskon atau batas waktu palsu. Pilih setelah yakin.</p>
     </section>
@@ -1028,6 +1060,11 @@
     document.querySelectorAll('a[data-package]').forEach(function(link){
       link.addEventListener('click', function(){
         if (typeof window.fbq === 'function') {
+          window.fbq('track', 'InitiateCheckout', {
+            content_name: link.dataset.package || 'unknown',
+            value: Number(link.dataset.price || 0),
+            currency: 'IDR'
+          });
           window.fbq('trackCustom', 'AffiliateOutboundClick', {
             package_name: link.dataset.package || 'unknown',
             displayed_price_idr: Number(link.dataset.price || 0)
@@ -1035,6 +1072,19 @@
         }
       });
     });
+
+    // ViewContent sekali saat bagian harga terlihat.
+    (function(){
+      const pricing = document.getElementById('paket');
+      if (!pricing || !('IntersectionObserver' in window)) return;
+      const io = new IntersectionObserver(function(entries){
+        if (entries.some(function(e){ return e.isIntersecting; })) {
+          if (typeof window.fbq === 'function') window.fbq('track', 'ViewContent', {content_name: 'pricing', currency: 'IDR', value: 149000});
+          io.disconnect();
+        }
+      }, {threshold: 0.3});
+      io.observe(pricing);
+    })();
 
     // Catat klik konsultasi WhatsApp tanpa menghambat pembukaan tab WhatsApp.
     document.querySelectorAll('[data-whatsapp-consult]').forEach(function(link){
